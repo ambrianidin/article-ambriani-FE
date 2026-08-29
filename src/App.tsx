@@ -16,9 +16,9 @@ function App() {
     <div className="layout">
       <aside className="sidebar">
         <div className="brand">
-          <span className="brand-mark">SV</span>
+          <span className="brand-mark">A</span>
           <div>
-            <strong>Sharing Vision</strong>
+            <strong>Article Ambriani</strong>
             <span className="brand-sub">Dashboard Article</span>
           </div>
         </div>
